@@ -41,6 +41,7 @@ members = [
 	"pallets/session-benchmarking",
 	"pallets/profile",
 	"pallets/entry",
+	"pallets/pallet-rwa",
 	"primitives/cord",
 	"primitives/network-membership",
 	"runtimes/common",
